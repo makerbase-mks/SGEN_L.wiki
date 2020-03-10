@@ -8,13 +8,13 @@
 - Support Marlin2.0 and Smoothieware firmware
 
 # Board display
-
+![MKS SGEN_L V1.0](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1.png)
 # Dimensions
-
+![MKS SGEN_L V1.0_SIZE](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_SIZE.png)
 # Pin
-
+![MKS SGEN_L V1.0 PIN](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_PIN.png)
 # Board wiring diagram
-
+![MKS SGEN_L V1.0 WIRING](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_WIRING.png)
 # Firmware
   - Marlin2.0 link: https://github.com/MarlinFirmware/Marlin/tree/bugfix-2.0.x
   - Smoothieware link: http://smoothieware.org/
