@@ -1,1 +1,23 @@
-Welcome to the SGEN_L wiki!
+# Welcome to the MKS-SGEN_L-V1 wiki!
+
+### Brief introduction
+MKS SGEN_L V1 is powerful 32-bit 3D printer control board. The CPU is LPC1768 100MHZ, 5AXIS interface, has 1 way FANs and Dc12/24V out interface, support TMC UART and SPI mode...
+
+# Contents
+- [Hardware description](Hardware_description)
+  - [Wiring Pinout and Size](Hardware_description#Wiring_Pinout_and_Size)
+  - Comparison SGEN_L V2 [click here](https://github.com/makerbase-mks/MKS-SGEN_L-V2/wiki/Hardware_description#Comparison)
+- [Marlin firmware](Marlin_firmware)
+- Configuring the hardware
+  - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
+  - [MKS TMC2209 V2.0](Drivers_MKS_TMC2209)
+  - [MKS TFT35/70](Display_MKS_TFT35/70)
+  - [LCD12864/2004](LCD12864_2004)
+  - [3D Touch](3D_TOUCH)
+  - [MKS PWC](MKS_PWC)
+  - [MKS UPS](MKS_UPS)
+  - [MKS FES](MKS_FES)
+- [Video Tutorials](Video_Tutorials)
+- Extended use
+  - [MKS TFT WIFI](MKS_TFT_WIFI)
+- FAQ
