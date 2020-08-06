@@ -13,7 +13,7 @@
 - Used with MKS TFT35:Connect to “PB1” on MKS TFT display;
 
 - Used with LCD12864:Connect to "Z+ endstop" on MKS SGEN_L V1.0 Board:
-![sgenlfes](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Hardware/Image/sgenlfes.jpg)
+![sgenlfes](https://github.com/makerbase-mks/SGEN_L/tree/master/Hardware/Image/MKS_SGEN_L_V1_Z+.png)
 
 # MKS SGEN_L Firmware setting
 **If you use MKS FES on MKS TFT35, you need's setting marlin firmware**
