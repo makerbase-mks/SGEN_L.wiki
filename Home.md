@@ -4,8 +4,8 @@
 MKS SGEN_L V1 is powerful 32-bit 3D printer control board. The CPU is LPC1768 100MHZ, 5AXIS interface, has 1 way FANs and Dc12/24V out interface, support TMC UART and SPI mode...
 
 # Contents
-- [Hardware description](Hardware_description)
-  - [Wiring Pinout and Size](Hardware_description#Wiring_Pinout_and_Size)
+- Hardware description
+  - [Wiring Pinout and Size](Hardware_description)
   - Comparison SGEN_L V2 [click here](https://github.com/makerbase-mks/MKS-SGEN_L-V2/wiki/Hardware_description#Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
