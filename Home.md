@@ -19,5 +19,4 @@ MKS SGEN_L V1 is powerful 32-bit 3D printer control board. The CPU is LPC1768 10
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
 - Extended use
-  - [MKS TFT WIFI](MKS_TFT_WIFI)
 - FAQ
