@@ -43,7 +43,7 @@
        - Enable #define PSU_CONTROL
        - Set #define PSU_ACTIVE_HIGH true
 
-    -  Add the following text in pins_MKS_SGEN_L_V2.h：
+    -  Add the following text in pins_MKS_SGEN_L.h：
     ```
         #ifndef PS_ON_PIN
            #define PS_ON_PIN         P1_23    //PW_OFF, you can change it to other pin
