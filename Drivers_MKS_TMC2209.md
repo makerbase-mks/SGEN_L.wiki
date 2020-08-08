@@ -11,7 +11,7 @@ Tmc2209 have all function of tmc2208,can completely replace tmc2208. At the same
     - Configuration.h:#define INVERT_X_DIR  false-->true   or true-->false
 
 - If you don't use sensorless-homing function, remove jumper cap from here:
-![MKS_SGEN_L_sensorless-homing_jumper]https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_DIAG_SETTING.png)
+![MKS_SGEN_L_sensorless-homing_jumper](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_DIAG_SETTING.png)
 
 # Dir/step mode set
 - Setting method of jumper cap can be referred to [Use tutorial](https://www.youtube.com/watch?v=eF8Mqa2Y3oo),microstep setting recommend 16.
