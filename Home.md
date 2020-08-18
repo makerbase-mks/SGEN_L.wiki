@@ -6,7 +6,7 @@ MKS SGEN_L V1 is powerful 32-bit 3D printer control board. The CPU is LPC1768 10
 # Contents
 - Hardware description
   - [Wiring Pinout and Size](Hardware_description)
-  - Comparison SGEN_L V2 [click here](https://github.com/makerbase-mks/MKS-SGEN_L-V2/wiki/Hardware_description#Comparison)
+  - [Comparison between MKS SGEN_L V2.0 and MKS SGEN_L V1.0](Hardware_description#Comparison)
 - [Marlin firmware](Marlin_firmware)
 - Configuring the hardware
   - [MKS TMC2225/2208](Drivers_MKS_TMC2225_2208)
@@ -18,5 +18,4 @@ MKS SGEN_L V1 is powerful 32-bit 3D printer control board. The CPU is LPC1768 10
   - [MKS UPS](MKS_UPS)
   - [MKS FES](MKS_FES)
 - [Video Tutorials](Video_Tutorials)
-- Extended use
 - FAQ
