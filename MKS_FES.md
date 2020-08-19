@@ -15,17 +15,7 @@
 - Used with LCD12864:Connect to "Z+ endstop" on MKS SGEN_L V1.0 Board:
 ![sgenlfes](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_V1_Z%2B.png)
 
-# MKS SGEN_L Firmware setting
-**If you use MKS FES on MKS TFT35, you need not setting marlin firmware**
-- In configuration.h
-  - Enable #define FILAMENT_RUNOUT_SENSOR
-  - Enable #define NOZZLE_PARK_FEATURE
-  
-- In pins_MKS_SGEN_L.h
-  - Add #define FIL_RUNOUT_PIN     P1_24 //You can change to other pin
 
-- In confiuration_adv.h
-  - Enable #define ADVANCED_PAUSE_FEATURE
   
 # How to use
 - Work with MKS TFT35
@@ -39,6 +29,17 @@
     - You need reload supplies and resume printing
 
 - Work with LCD12864
+  - MKS SGEN_L Firmware setting
+    - In configuration.h
+      - Enable #define FILAMENT_RUNOUT_SENSOR
+      - Enable #define NOZZLE_PARK_FEATURE
+  
+    - In pins_MKS_SGEN_L.h
+      - Add #define FIL_RUNOUT_PIN     P1_24 //You can change to other pin
+
+    - In confiuration_adv.h
+      - Enable #define ADVANCED_PAUSE_FEATURE
+
   - Usage method
     - If the material is interrupted or out of material during printing, it will be triggered and enter the pause interface
     - You need reload supplies and resume printing
