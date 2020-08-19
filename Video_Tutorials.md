@@ -19,3 +19,5 @@
 - [Used with LCD12864 and MKS FES](https://www.youtube.com/watch?v=6Hk5Zk_G968)
 
 - [Used with MKS TFT35 and MKS FES](https://www.youtube.com/watch?v=LYCn9KCoLLA)
+
+- [Use MKS TOOL to configure firmware and set up the user interface](https://www.youtube.com/watch?v=XZh-oBw469s)
