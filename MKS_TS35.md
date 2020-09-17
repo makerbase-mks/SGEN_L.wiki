@@ -5,12 +5,9 @@
   - MKS TS35 connect to MKS SGEN_L V1 by EXP1/EXP2 interface.
 
 # Marlin firmware setting
-  - Use MKS SGEN_L V1 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/MKS-SGEN_L-V2/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35%2BSGEN_L%20V2/Marlin-bugfix-2.0.x.rar), you only setting default_envs and MOTHERBOARD.
-  - Platformio.ini file
-    - default_envs = LPC1768
-    
-  - Configuratio.h file
-    - Setting: #define MOTHERBOARD BOARD_MKS_SGEN_L
+  - Use MKS SGEN_L V1 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/SGEN_L/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35/Marlin-bugfix-2.0.x.rar)
+
+  - You needn't change it. MKS has config is OK.
    
   - Compile marlin firmware and **.pio->build->LPC1768** copy firmware.bin to TF card and insert motherboard update it
 
