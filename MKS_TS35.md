@@ -10,5 +10,5 @@
   - You needn't change it. MKS has config is OK.
 
 # TEST
-  - You can touch it and operating, display like this:
+  - Display like this:
   ![MKS_SGEN_L_TS35](https://github.com/makerbase-mks/SGEN_L/blob/master/Hardware/Image/MKS_SGEN_L_TS35.png)
