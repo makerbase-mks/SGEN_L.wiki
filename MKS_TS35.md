@@ -13,7 +13,7 @@
   - 12864 Marlin UI
     - Configuration.h : disenable #define TFT_480x320_SPI and enable #define SPI_GRAPHICAL_TFT
 
-  - Notice: **MKS SGEN_L V2 doesn't support MKS UI**
+  - Notice: **MKS SGEN_L V1 doesn't support MKS UI**
 
 # TEST
   - Display like this
