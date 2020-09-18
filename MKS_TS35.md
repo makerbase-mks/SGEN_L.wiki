@@ -7,7 +7,11 @@
 # Marlin firmware setting
   - Use MKS SGEN_L V1 path [MKS TS35 for MKS SGEN_L marlin](https://github.com/makerbase-mks/SGEN_L/blob/master/Firmware/Marlin-bugfix-2.0.x-MKS%20TS35/Marlin-bugfix-2.0.x.rar)
 
-  - You needn't change it. MKS has config is OK.
+  - Color Marlin UI  
+    - You needn't change it. MKS has config is OK.Default is Color Marlin UI
+
+  - 12864 Marlin UI
+    - Configuration.h : disenable #define TFT_480x320_SPI and enable #define SPI_GRAPHICAL_TFT
 
 # TEST
   - Display like this:
